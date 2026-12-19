@@ -1,4 +1,4 @@
-# mtthuyling-mtthuyling
+
 <!-- Animated Typing Banner -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Mai+Linh+%F0%9F%91%8B;Fullstack+Web+%26+Mobile+Developer;React+%E2%80%A2+TypeScript+%E2%80%A2+Laravel+%E2%80%A2+Flutter" alt="Typing SVG" />
